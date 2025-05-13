@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  We will from now on publish **[PLUGINS](https://gitlab.com/shabinder/soundbound#-disclaimer)** for **[Soundbound](https://soundbound.app)**, which users can install **explicitly** on their own responsibility [(*disclaimer*)](https://gitlab.com/shabinder/soundbound#-disclaimer).
 
  - [Soundbound Installation Guide.](https://soundbound.app/install)
@@ -141,3 +142,6 @@ Disclaimer
 ----
 Downloading copyright songs may be illegal in your country. This tool is for educational purposes only and was created only to show how Music Platform's Apis like Spotify's API can be exploited to download music. Please support the artists by buying their music.
 
+=======
+# MusicFlyer
+>>>>>>> 16ea9011402d4e5a42358573c593063ee74f53b7
